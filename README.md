@@ -1,4 +1,4 @@
-# DTC-Galgotias-Batch No:5 -Task 6- Design Thinking board
+# DTC-Galgotias-Batch No:5 -M2-Task 7- Design Thinking board
 
 ## Course Name: Critical Thinking, Design Thinking, Leadership and Teamwork (DTC)
 ### Institute: Galgotias University
